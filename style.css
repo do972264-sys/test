@@ -780,6 +780,11 @@ body {
   .screen-gallery .compare-screen {--compare-photo-width:64px;--compare-photo-height:56px;--compare-content-gap:var(--space-2);}
 }
 @media (min-width:1024px) {
+  /* Center the desktop application shell; preserve full-bleed home photography. */
+  body {
+    --desktop-shell-width:clamp(864px,62vw,1184px);
+    --app-outer-margin:max(80px,calc((100vw - var(--desktop-shell-width)) / 2));
+  }
   .screen-gallery .phone {--page-margin:var(--space-8);}
   .screen-gallery .theme-grid {gap:var(--space-3);}
   .screen-gallery .compare-screen {--compare-gap:var(--space-6);}
